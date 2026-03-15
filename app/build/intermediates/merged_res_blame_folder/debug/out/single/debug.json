@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\mipmap_ic_launcher.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\mipmap\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_day_button_selected.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\day_button_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_ic_vibrate.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\ic_vibrate.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_ic_silent.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\ic_silent.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_time_background.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\time_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\layout_activity_map_picker.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\layout\\activity_map_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\layout_item_timetable.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\layout\\item_timetable.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\layout_item_rule.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\layout\\item_rule.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_day_button_unselected.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\day_button_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_ic_normal.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\ic_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_circle_background.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\circle_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\mipmap_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\mipmap\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_ic_toggle_on.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\ic_toggle_on.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\layout_activity_add_rule.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\layout\\activity_add_rule.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\drawable_ic_toggle_off.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\drawable\\ic_toggle_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\layout_dialog_add_timetable.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\layout\\dialog_add_timetable.xml"
+    },
+    {
+        "merged": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-merged_res-45:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\saravanan\\.gradle\\daemon\\8.5\\com.example.smartsilence.app-main-47:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "com.example.smartsilence.app-merged_res-45:/layout_activity_add_rule.xml.flat",
+        "source": "com.example.smartsilence.app-main-47:/layout/activity_add_rule.xml"
+    }
+]
